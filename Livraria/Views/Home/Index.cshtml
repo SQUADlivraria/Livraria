@@ -2,6 +2,18 @@
     ViewData["Title"] = "Início";
 }
 
+@if (TempData["MensagemSucesso"] != null)
+{
+    <div class="alert alert-success alert-dismissible fade show" role="alert">
+        @TempData["MensagemSucesso"]
+
+        <button type="button" class="btn-close"
+                data-bs-dismiss="alert"
+                aria-label="Fechar">
+        </button>
+    </div>
+}
+
 <div class="text-center">
     <h1 class="display-4 fw-bold">
         @if (User.Identity?.IsAuthenticated == true)
@@ -24,5 +36,7 @@
            class="btn btn-primary btn-lg">
             Cadastrar Livros
         </a>
+
     </div>
+
 </div>

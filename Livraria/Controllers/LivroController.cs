@@ -34,10 +34,11 @@ namespace Livraria.Controllers
 
             await _livroRepository.Cadastrar(livro);
 
-            return RedirectToAction("Index");
+            TempData["MensagemSucesso"] = "Livro cadastrado com sucesso!";
+
+            return RedirectToAction("Index", "Home");
         }
 
-        [HttpGet]
         public async Task<IActionResult> Editar(int id)
         {
             var livro = await _livroRepository.BuscarPorId(id);
