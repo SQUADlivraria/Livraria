@@ -8,10 +8,10 @@
 .login-container {
     background-color: #ffffff;
     width: 100%;
-    max-width: 850px;
+    max-width: 600px;
     height: fit-content !important;
     margin: 25px auto 20px auto;
-    padding: 25px 40px 25px 40px !important;
+    padding: 25px 35px 25px 35px !important;
     border-radius: 8px;
     box-shadow: 0 2px 10px rgba(0, 0, 0, 0.1);
     box-sizing: border-box;

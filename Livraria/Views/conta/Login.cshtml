@@ -1,6 +1,7 @@
 ﻿@model Livraria.Models.LoginViewModel
 
 <link rel="stylesheet" href="~/css/login.css" asp-append-version="true" />
+<div class="login-container">
     <div class="row justify-content-center">
         <div class="col-md-4">
             <h1>Login</h1>
@@ -34,7 +35,7 @@
             <p class="cadastro">
                 Não tem uma conta?
                 <a asp-controller="Conta"
-                   asp-action="CriarConta">Cadastre-se</a>
+                   asp-action="Cadastro">Cadastre-se</a>
             </p>
         </form>
     </div>
