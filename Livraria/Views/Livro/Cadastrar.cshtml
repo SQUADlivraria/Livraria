@@ -1,0 +1,41 @@
+﻿@model Livraria.Models.Livro
+
+@{
+    ViewData["Title"] = "Cadastrar Livro";
+}
+
+<div class="container mt-5">
+    <h2 class="mb-4">Cadastrar Livro</h2>
+
+    <form asp-controller="Livro" asp-action="Cadastrar" method="post">
+
+        <div class="mb-3">
+            <label asp-for="Isbn" class="form-label">ISBN</label>
+            <input asp-for="Isbn" class="form-control" />
+        </div>
+
+        <div class="mb-3">
+            <label asp-for="Nome" class="form-label">Nome do Livro</label>
+            <input asp-for="Nome" class="form-control" />
+        </div>
+
+        <div class="mb-3">
+            <label asp-for="Descricao" class="form-label">Descrição</label>
+            <textarea asp-for="Descricao" class="form-control" rows="4"></textarea>
+        </div>
+
+        <div class="mb-3">
+            <label asp-for="Valor" class="form-label">Valor</label>
+            <input asp-for="Valor" type="number" step="0.01" class="form-control" />
+        </div>
+
+        <button type="submit" class="btn btn-primary">
+            Cadastrar Livro
+        </button>
+
+        <a asp-controller="Home" asp-action="Index" class="btn btn-secondary">
+            Voltar
+        </a>
+
+    </form>
+</div>
